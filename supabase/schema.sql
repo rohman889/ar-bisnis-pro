@@ -1,0 +1,5 @@
+-- CATATAN KESELAMATAN:
+-- Jangan jalankan skema single-user lama dari paket awal pada project AR-BISNIS-PRO.
+-- Project tersebut sudah memakai struktur multi-tenant:
+-- organizations, branches, memberships, finance_transactions.
+-- Gunakan hanya migrasi yang telah diaudit secara khusus untuk project tersebut.
