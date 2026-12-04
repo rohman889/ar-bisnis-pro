@@ -111,7 +111,7 @@ export default function Home() {
 
   if (!isSupabaseConfigured) return (
     <main className="auth-wrap"><section className="auth-card">
-      <div className="brandmark">AR</div><h1>AR BISNIS PRO</h1>
+      <img src="/LOGO%20AR.webp" alt="Logo AR" style={{ width: 112, height: 112, objectFit: "contain", display: "block", margin: "0 auto 16px" }} /><h1>AR BISNIS PRO</h1>
       <p>Konfigurasi Supabase belum diisi.</p>
       <p className="hint">Tambahkan NEXT_PUBLIC_SUPABASE_URL dan NEXT_PUBLIC_SUPABASE_ANON_KEY pada .env.local atau Environment Variables Vercel. Gunakan hanya project AR-BISNIS-PRO.</p>
     </section></main>
@@ -119,7 +119,7 @@ export default function Home() {
 
   if (!session) return (
     <main className="auth-wrap"><section className="auth-card">
-      <div className="brandmark">AR</div><h1>AR BISNIS PRO</h1><p>Platform manajemen usaha multi-cabang.</p>
+      <img src="/LOGO%20AR.webp" alt="Logo AR" style={{ width: 112, height: 112, objectFit: "contain", display: "block", margin: "0 auto 16px" }} /><h1>AR BISNIS PRO</h1><p>Platform manajemen usaha multi-cabang.</p>
       <form onSubmit={authenticate}>
         {mode === 'signup' && <label>Nama lengkap<input value={fullName} onChange={e => setFullName(e.target.value)} required /></label>}
         <label>Email<input type="email" autoComplete="email" value={email} onChange={e => setEmail(e.target.value)} required /></label>
@@ -138,7 +138,7 @@ export default function Home() {
 
   if (!organization) return (
     <main className="auth-wrap"><section className="auth-card">
-      <div className="brandmark">AR</div><h1>Buat usaha pertama</h1>
+      <img src="/LOGO%20AR.webp" alt="Logo AR" style={{ width: 112, height: 112, objectFit: "contain", display: "block", margin: "0 auto 16px" }} /><h1>Buat usaha pertama</h1>
       <p>Akun {session.user.email} sudah masuk. Lengkapi data usaha untuk membuat organisasi dan cabang utama.</p>
       <form onSubmit={createOrganization}>
         <label>Nama usaha<input value={orgName} onChange={e => setOrgName(e.target.value)} required /></label>
@@ -157,7 +157,7 @@ export default function Home() {
   return (
     <main className="layout">
       <aside>
-        <div className="logo"><b>AR</b><span><strong>AR BISNIS PRO</strong><small>Manajemen Usaha</small></span></div>
+        <div className="logo"><img src="/LOGO%20AR.webp" alt="Logo AR" style={{ width: 48, height: 48, objectFit: "contain" }} /><span><strong>AR BISNIS PRO</strong><small>Manajemen Usaha</small></span></div>
         <nav><button className="active">Organisasi</button><button disabled>Transaksi (tahap berikutnya)</button><button disabled>Penggajian</button><button disabled>Supplier</button><button disabled>Laporan</button><button disabled>Pengaturan</button></nav>
         <div className="sidefoot"><small>{session.user.email}</small><button onClick={logout}>Keluar</button></div>
       </aside>
